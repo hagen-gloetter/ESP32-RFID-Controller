@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title description">
+  <title id="title">ESP32 DevKit zu RC522 Anschlussdiagramm</title>
+  <desc id="description">Logische SPI-Verbindungen: ESP32 GPIO 18 zu SCK, GPIO 19 zu MISO, GPIO 23 zu MOSI, GPIO 5 zu SDA/SS, GPIO 22 zu RST, 3V3 zu 3.3V und GND zu GND.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17212b; }
+      .title { font-size: 25px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #475569; }
+      .board-title { font-size: 20px; font-weight: 700; fill: #fff; }
+      .pin { font-size: 16px; font-weight: 600; }
+      .small { font-size: 14px; fill: #334155; }
+      .board { fill: #176b58; stroke: #104c40; stroke-width: 3; }
+      .reader { fill: #087c91; stroke: #075b6c; stroke-width: 3; }
+      .pad { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; }
+      .wire { fill: none; stroke-width: 4; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="590" rx="18" fill="#f1f5f9"/>
+  <text x="500" y="46" text-anchor="middle" class="title">ESP32 DevKit ↔ RC522 (SPI)</text>
+  <text x="500" y="73" text-anchor="middle" class="subtitle">Logische GPIO-Zuordnung · Board-Headerpositionen koennen abweichen</text>
+
+  <rect x="70" y="105" width="325" height="390" rx="24" class="board"/>
+  <text x="232" y="145" text-anchor="middle" class="board-title">ESP32 DevKit</text>
+  <text x="232" y="169" text-anchor="middle" class="subtitle" fill="#e2e8f0">Voreinstellung: ESP32-WROOM DevKit</text>
+
+  <rect x="605" y="105" width="325" height="390" rx="24" class="reader"/>
+  <text x="767" y="145" text-anchor="middle" class="board-title">RC522 / MFRC522</text>
+  <text x="767" y="169" text-anchor="middle" class="subtitle" fill="#e2e8f0">SPI-Modul</text>
+
+  <g class="wire">
+    <path d="M385 220 H615" stroke="#f59e0b"/>
+    <path d="M385 265 H615" stroke="#a855f7"/>
+    <path d="M385 310 H615" stroke="#22c55e"/>
+    <path d="M385 355 H615" stroke="#ef4444"/>
+    <path d="M385 400 H615" stroke="#3b82f6"/>
+    <path d="M385 445 H615" stroke="#f97316"/>
+    <path d="M385 475 H615" stroke="#64748b"/>
+  </g>
+
+  <g>
+    <circle cx="385" cy="220" r="7" class="pad"/><circle cx="615" cy="220" r="7" class="pad"/>
+    <circle cx="385" cy="265" r="7" class="pad"/><circle cx="615" cy="265" r="7" class="pad"/>
+    <circle cx="385" cy="310" r="7" class="pad"/><circle cx="615" cy="310" r="7" class="pad"/>
+    <circle cx="385" cy="355" r="7" class="pad"/><circle cx="615" cy="355" r="7" class="pad"/>
+    <circle cx="385" cy="400" r="7" class="pad"/><circle cx="615" cy="400" r="7" class="pad"/>
+    <circle cx="385" cy="445" r="7" class="pad"/><circle cx="615" cy="445" r="7" class="pad"/>
+    <circle cx="385" cy="475" r="7" class="pad"/><circle cx="615" cy="475" r="7" class="pad"/>
+  </g>
+
+  <g class="pin">
+    <text x="105" y="226" fill="#fff">GPIO 18  ·  SCK</text>
+    <text x="105" y="271" fill="#fff">GPIO 19  ·  MISO</text>
+    <text x="105" y="316" fill="#fff">GPIO 23  ·  MOSI</text>
+    <text x="105" y="361" fill="#fff">GPIO 5    ·  SS/CS</text>
+    <text x="105" y="406" fill="#fff">GPIO 22  ·  RST</text>
+    <text x="105" y="451" fill="#fff">3V3</text>
+    <text x="105" y="481" fill="#fff">GND</text>
+
+    <text x="650" y="226" fill="#fff">SCK</text>
+    <text x="650" y="271" fill="#fff">MISO</text>
+    <text x="650" y="316" fill="#fff">MOSI</text>
+    <text x="650" y="361" fill="#fff">SDA / SS</text>
+    <text x="650" y="406" fill="#fff">RST</text>
+    <text x="650" y="451" fill="#fff">3.3V</text>
+    <text x="650" y="481" fill="#fff">GND</text>
+  </g>
+
+  <text x="500" y="530" text-anchor="middle" class="small">IRQ bleibt unbeschaltet · RC522 ausschliesslich mit 3,3 V betreiben · keine 5-V-Signale</text>
+  <text x="500" y="555" text-anchor="middle" class="small">SDA am RC522 ist hier SPI-Chip-Select (SS), nicht I²C-SDA.</text>
+</svg>
